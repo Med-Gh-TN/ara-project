@@ -1,0 +1,23 @@
+# Web Framework & Server
+fastapi
+uvicorn
+pydantic
+sse-starlette
+
+# Environment Variables
+python-dotenv
+
+# Database (Relational)
+aiosqlite
+
+# Database & AI (Semantic/Vector)
+faiss-cpu
+sentence-transformers
+numpy
+
+# Swarm Agents & Networking
+httpx
+duckduckgo-search
+
+
+qdrant-client
