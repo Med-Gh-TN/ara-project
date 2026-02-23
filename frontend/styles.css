@@ -1,0 +1,64 @@
+/* Global Background & Theme 
+  Replicating the Gradio linear-gradient: linear-gradient(135deg, #0a001f, #1a0033)
+*/
+body {
+    background: linear-gradient(135deg, #0a001f, #1a0033);
+    color: #e0d4ff;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Typography Glows */
+.header-glow {
+    color: #a5b4fc;
+    text-shadow: 0 0 10px rgba(165, 180, 252, 0.3);
+}
+
+/* Chat Window Container */
+.chat-window {
+    border: 2px solid #00ffff;
+    border-radius: 16px;
+    background: rgba(15, 10, 40, 0.85);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 0 20px rgba(0, 255, 255, 0.05);
+}
+
+/* Message Bubbles */
+.user-msg {
+    background: linear-gradient(135deg, #7b00ff, #ff00c8);
+    border-radius: 20px 20px 5px 20px;
+    color: white;
+}
+
+.bot-msg {
+    background: rgba(30, 20, 70, 0.95);
+    border: 1px solid #00ffcc;
+    border-radius: 5px 20px 20px 20px;
+    color: #e2e8f0;
+}
+
+/* Terminal Log UI */
+.terminal-window {
+    background: #020617;
+    scrollbar-width: thin;
+    scrollbar-color: #334155 transparent;
+}
+
+/* Custom Scrollbars for Webkit (Chrome/Safari/Edge) */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* Input Area Fixes */
+textarea {
+    transition: box-shadow 0.2s ease-in-out;
+}
