@@ -1,3 +1,10 @@
+import sys
+import os
+
+# --- SILICON VALLEY PATH HACK ---
+# This forces Python to look at the current folder for our 'backend' package
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+
 import asyncio
 import json
 import logging
@@ -6,7 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
-# We now reach into the 'backend' package specifically
+# Absolute imports from the backend package
 from backend.database.sqlite_client import init_db, SQLiteClient
 from backend.swarm.cognitive import analyze_cognition
 from backend.swarm.search import check_facts
@@ -30,6 +37,7 @@ db_client = SQLiteClient()
 
 @app.on_event("startup")
 async def startup_event():
+    logger.info("🚀 Ara is waking up...")
     await init_db()
 
 class ChatRequest(BaseModel):
